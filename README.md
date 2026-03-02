@@ -9,11 +9,7 @@ This project uses:
 * **CelebA Dataset** for training
 * Built with **Python 3.12.10** and **TensorFlow 2.19.0**
 * Yolo8n model
-*CelebA Dataset
-*   Large-scale face attributes dataset
-*   200K+ celebrity images
-*   Images size: 64x64
-
+* CelebA Dataset
 
 ## 📊 Training Results
 

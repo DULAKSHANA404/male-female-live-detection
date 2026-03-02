@@ -25,6 +25,4 @@ This project uses:
 
 ![Loss Graph](images/loss.png)
 
-> ⚠️ Replace `images/accuracy.png` and `images/loss.png` with the correct paths to your graph images.
-
 ---
